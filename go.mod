@@ -27,6 +27,6 @@ require (
 	modernc.org/memory v1.13.1 // indirect
 )
 
-go 1.27.4
+go 1.27.5
 
 tool github.com/matryer/moq
