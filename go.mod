@@ -22,7 +22,7 @@ require (
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/tools v0.53.0 // indirect
-	modernc.org/libc v1.83.1 // indirect
+	modernc.org/libc v1.83.2 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.13.2 // indirect
 )
@@ -30,3 +30,5 @@ require (
 go 1.27.5
 
 tool github.com/matryer/moq
+
+exclude golang.org/x/tools v0.54.0 // Module updates need go/types/exportdata, unavailable in Go 1.27.
